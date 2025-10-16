@@ -1,17 +1,16 @@
 <h1 align="center">Hi there 👋, I'm Théo Bredemann</h1>
 <h3 align="center">Love for IoT, AI and digital world</h3>
 
-- 🔭 I’m currently working on **AI, Machine Learning, Python and SQL**
 
 - 💬 Ask me about **IoT, Energy, AI, Python**
 
-- 📫 How to reach me: **guilhermebredemann@gmail.com**
+- 📫 How to reach me: **theobredemann@icloud.com**
 
-- 📄 More details at: [www.linkedin.com/in/guilherme-theo](www.linkedin.com/in/guilherme-theo)
+- 📄 More details at: [https://www.linkedin.com/in/theo-bredemann/](https://www.linkedin.com/in/theo-bredemann/)
 
 <h3 align="left">Contacts:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/guilherme-theo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/guilherme-theo" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/theo-bredemann/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/theo-bredemann/" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
