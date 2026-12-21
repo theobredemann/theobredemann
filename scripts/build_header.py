@@ -3,9 +3,16 @@
 Data: public Kaggle solar plant dataset (Plant 1), see data/plant1_15min.csv. Stdlib only."""
 import csv, datetime as dt, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-DAY = dt.date(2020, 6, 6)
-pts = [(dt.datetime.fromisoformat(r["t"]), float(r["dc_kw"])) for r in csv.DictReader(open(ROOT / "data/plant1_15min.csv"))]
-pts = [(t, v) for t, v in pts if t.date() == DAY]
+import collections
+allp = [(dt.datetime.fromisoformat(r["t"]), float(r["dc_kw"])) for r in csv.DictReader(open(ROOT / "data/plant1_15min.csv"))]
+days = collections.defaultdict(list)
+for t, v in allp: days[t.date()].append((t, v))
+# smoothest full day = clearest sky
+full = {d: p for d, p in days.items() if len(p) >= 94}
+roughness = lambda p: sum(abs(a[1] - b[1]) for a, b in zip(p, p[1:])) / max(v for _, v in p)
+DAY = min(full, key=lambda d: roughness(full[d]))
+pts = full[DAY]
+print("day", DAY)
 vmax = max(v for _, v in pts)
 W, H, X0, X1, Y0, Y1 = 900, 230, 40, 860, 205, 150
 secs = lambda t: t.hour * 3600 + t.minute * 60
