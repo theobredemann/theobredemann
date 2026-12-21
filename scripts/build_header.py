@@ -22,9 +22,9 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
 <style>
 :root{{--fg:#1f2328;--mut:#656d76;--acc:#1a7f37;--ln:#d0d7de}}
 @media (prefers-color-scheme:dark){{:root{{--fg:#f0f6fc;--mut:#8b949e;--acc:#3fb950;--ln:#30363d}}}}
-.curve{{stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 3.2s ease-out .2s forwards}}
-@keyframes draw{{to{{stroke-dashoffset:0}}}}
-@media (prefers-reduced-motion:reduce){{.curve{{animation:none;stroke-dashoffset:0}}}}
+.curve{{stroke-dasharray:2400;animation:draw 3.2s ease-out .2s backwards}}
+@keyframes draw{{from{{stroke-dashoffset:2400}}to{{stroke-dashoffset:0}}}}
+@media (prefers-reduced-motion:reduce){{.curve{{animation:none}}}}
 </style>
 <text x="40" y="68" font-size="40" font-weight="600" fill="var(--fg)" letter-spacing="-0.5">Théo Bredemann</text>
 <text x="40" y="100" font-size="17" fill="var(--mut)">Technical Lead · IoT, Edge &amp; Connected Products</text>
