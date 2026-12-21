@@ -6,10 +6,39 @@ I lead engineering for connected products where hardware, edge software and mach
 
 **Before.** Eight years in energy technology: industrial IoT hardware and firmware, an event-driven Kafka platform ingesting 1M+ datapoints a day, and operations across 500+ solar plants.
 
+## Instrumentation and telemetry
+
+The full path from a sensor to a decision, which I have built at every layer.
+
+| Layer | What I have worked with |
+|---|---|
+| **Sensing and field devices** | Utility energy meters (ABNT NBR 14522 implemented from scratch), Modbus devices, solar inverters and plants, building management systems, cameras for on-device computer vision |
+| **Hardware and firmware** | Custom IoT devices on SAMD21, STM32 and ESP32. Embedded C on NuttX RTOS. Schematics and PCBs in Altium, plus BOM, suppliers, manufacturing, import and homologation |
+| **Connectivity** | LoRa P2P, Sigfox, GSM and cellular, Wi-Fi, Ethernet. Bandwidth diagnosis on fleets sharing constrained cellular links |
+| **Protocols** | MQTT, Modbus, HTTP, FTP |
+| **Edge** | Python on ARM Linux, Docker and CI/CD deployments, remote device operation, local inference for computer vision |
+| **Ingestion and platform** | Event-driven pipelines on Apache Kafka, FastAPI services, PostgreSQL, Azure IoT Hub and Functions, ThingsBoard, integrations with DEXMA and Wattics |
+| **Observability and analytics** | Grafana, Power BI, time-series modelling (LightGBM, XGBoost, LSTM), online change detection |
+
+**Scale:** 1M+ datapoints a day on a single ingestion platform · 500+ solar plants and 20,000+ consumer units · ~20 Class A to AAA buildings (energy, water and GRESB) · utility meter fleets, solar plants and BMS across Brazil and Portugal.
+
 ## Selected work
 
 - [**solar-plant-problem-detection**](https://github.com/theobredemann/solar-plant-problem-detection): expected-generation models and online degradation monitoring for solar plants. Plant-level LightGBM reaches ~3.8% WAPE against ~19% for a persistence baseline, with an explicit leakage audit.
 - [**theobredemann.com**](https://github.com/theobredemann/theobredemann.com): self-hosted engineering notes on IoT, Python and AI.
+
+## Career
+
+| | |
+|---|---|
+| 2025 – now | **Reckon.ai**, Porto. Technical Lead, previously Senior Python Developer (edge, computer vision) |
+| 2024 – 2025 | **Helexia Portugal**, Porto. Sole developer and architect of e+Monitor, an IoT energy platform |
+| 2023 – 2024 | **Engecomp Tecnologia**, São Paulo. Technology Manager, team of four, proprietary IoT energy hardware |
+| 2022 – 2023 | **Helexia Brasil**, Rio de Janeiro. Created HelexiaHub (serverless IoT on Azure), built the solar operations desk |
+| 2020 – 2022 | **CTE**, São Paulo. Energy efficiency for institutional real estate portfolios (Hines, GTIS, Brookfield) |
+| 2018 – 2020 | **ENGIE Brasil**, São Paulo. IoT Engineer, firmware and hardware of industrial energy monitors |
+
+MBA in Artificial Intelligence, USP · B.E. Electronic Engineering, IFSP
 
 ## Writing
 
