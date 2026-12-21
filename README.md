@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Théo Bredemann, Technical Lead. IoT, Edge and Connected Products." width="100%">
+<img src="assets/header-solar.svg" alt="Théo Bredemann, Technical Lead. IoT, Edge and Connected Products." width="100%">
 
 I lead engineering for connected products where hardware, edge software and machine learning have to ship as one system.
 
